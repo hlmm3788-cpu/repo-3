@@ -1,0 +1,8 @@
+@RestController
+@requestMapping("/user")
+public class UserLoginController{
+@PostMapping("/login")
+public String login(@RequestBody UserDTO userDTO){
+    System.out.println("登录成功")
+    }
+}
