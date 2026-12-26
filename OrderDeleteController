@@ -1,0 +1,8 @@
+@RestController
+@RequestMapping("/order")
+public class OrderDeleteController{
+@DeleteMapping("/delete")
+public String OrderDelete(){
+    System.out.println("成功删除商品");
+    }
+}
