@@ -5,4 +5,8 @@ public class UserLoginController{
 public String Login(@RequestBody UserDTO userDTO){
     System.out.println("登录成功");
     }
+@PutMapping("/update")
+public String Update(){
+    System.out.println("更新成功");
+    }
 }
